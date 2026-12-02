@@ -107,7 +107,7 @@ def triage_finding(
     request: TriageRequest,
     access: AnalystAccess,
     session: SessionDep,
-    cache: CacheDep,  # new
+    cache: CacheDep,
 ) -> FindingOut:
     row = get_finding(session, access.organization.id, finding_id)
     if row is None:
